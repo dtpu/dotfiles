@@ -1,0 +1,11 @@
+*
+!.gitignore
+!/aerospace
+!/aerospace/*
+!/nvim
+!/nvim/*
+!/nvim/**/*
+!ghostty
+!ghostty/*
+!gh
+!gh/*

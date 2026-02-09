@@ -1,0 +1,10 @@
+# This is Git's per-user configuration file.
+[user]
+	email = danielpu2007@gmail.com
+	name = Daniel Pu
+# Please adapt and uncomment the following lines:
+#	name = Daniel Pu
+#	email = danielpu2007@gmail.com
+[pull]
+  rebase = true
+
