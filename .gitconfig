@@ -8,3 +8,5 @@
 [pull]
   rebase = true
 
+[core]
+	excludesFile = ~/.config/git/ignore
